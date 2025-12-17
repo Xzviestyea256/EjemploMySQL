@@ -3,7 +3,7 @@ En mi caso usé XAMPP
 
 Y se usó los siguientes comando para crear la base de datos, tabla y datos
 
-#Base de Datos
+#Base de Datos:
 CREATE DATABASE Ejemplo CHARACTER SET utf8mb4;
 USE Ejemplo;
 
@@ -15,5 +15,5 @@ CREATE TABLE usuarios (
 
 #Datos:
 INSERT INTO usuarios (nombre, correo) VALUES
-('Juan Perez', 'juan@mail.com'),
-('Ana Lopez', 'ana@mail.com');
+('Paul Sanchez', 'paulelcrack04@gmail.com'),
+('Juan Arcos', 'gameplaysextremos@gmail.com');
